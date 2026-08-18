@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Year 12 student CV for work placement opportunities in the UK." />
+  <meta name="robots" content="index,follow" />
+  <title> Sebastian Woods| Year 12 Student CV</title>
+  <style>
+    :root {
+      --ink: #172033;
+      --muted: #5d6778;
+      --paper: #ffffff;
+      --page: #eef2f7;
+      --accent: #284f9e;
+      --soft: #eaf0fb;
+      --line: #dce3ed;
+      --max: 940px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--page);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+                   "Segoe UI", sans-serif;
+      line-height: 1.6;
+    }
+
+    a { color: var(--accent); }
+    button, a.button { font: inherit; }
+
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      justify-content: center;
+      gap: .75rem;
+      padding: .8rem 1rem;
+      background: rgba(238, 242, 247, .94);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(10px);
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 42px;
+      padding: .65rem .95rem;
+      border: 1px solid var(--accent);
+      border-radius: 10px;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .button.secondary {
+      background: #fff;
+      color: var(--accent);
+    }
+    .button:focus-visible, a:focus-visible {
+      outline: 3px solid #9db9ef;
+      outline-offset: 2px;
+    }
+
+    main {
+      width: min(calc(100% - 2rem), var(--max));
+      margin: 2rem auto;
+      background: var(--paper);
+      border-radius: 18px;
+      box-shadow: 0 16px 50px rgba(24, 37, 61, .10);
+      overflow: hidden;
+    }
+
+    header {
+      padding: 3.25rem 3.5rem 2.25rem;
+      background: linear-gradient(135deg, #f8fbff, #edf3ff);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .eyebrow {
+      margin: 0 0 .35rem;
+      color: var(--accent);
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      font-size: .78rem;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(2.2rem, 7vw, 4.4rem);
+      line-height: 1;
+      letter-spacing: -.055em;
+    }
+    .headline {
+      margin: .9rem 0 1.2rem;
+      max-width: 720px;
+      color: var(--muted);
+      font-size: 1.08rem;
+    }
+
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .65rem 1.2rem;
+      font-size: .95rem;
+    }
+    .contact a { text-decoration: none; font-weight: 650; }
+
+    .content {
+      display: grid;
+      grid-template-columns: minmax(0, 1.55fr) minmax(240px, .8fr);
+      gap: 2.25rem;
+      padding: 2.5rem 3.5rem 3.25rem;
+    }
+
+    section + section { margin-top: 2.2rem; }
+    h2 {
+      margin: 0 0 .9rem;
+      font-size: 1rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    h3 { margin: 0; font-size: 1.05rem; }
+    p { margin: .35rem 0 0; }
+    .muted { color: var(--muted); }
+
+    .item {
+      padding: 0 0 1.3rem;
+      margin-bottom: 1.3rem;
+      border-bottom: 1px solid var(--line);
+    }
+    .item:last-child {
+      padding-bottom: 0;
+      margin-bottom: 0;
+      border-bottom: 0;
+    }
+    .meta {
+      margin-top: .15rem;
+      color: var(--muted);
+      font-size: .92rem;
+    }
+    ul {
+      margin: .55rem 0 0 1.15rem;
+      padding: 0;
+    }
+    li + li { margin-top: .35rem; }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .55rem;
+      margin-top: .65rem;
+    }
+    .skill {
+      padding: .38rem .62rem;
+      border-radius: 999px;
+      background: var(--soft);
+      color: #234477;
+      font-size: .9rem;
+      font-weight: 700;
+    }
+
+    aside {
+      border-left: 1px solid var(--line);
+      padding-left: 2rem;
+    }
+    .note {
+      padding: 1rem;
+      border: 1px solid #c9d7f0;
+      border-radius: 12px;
+      background: #f7faff;
+      color: #30415f;
+      font-size: .92rem;
+    }
+
+    footer {
+      padding: 1.25rem 3.5rem 1.8rem;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: .85rem;
+    }
+
+    @media (max-width: 760px) {
+      main { margin: 0; width: 100%; border-radius: 0; }
+      header, .content, footer { padding-left: 1.25rem; padding-right: 1.25rem; }
+      header { padding-top: 2.2rem; }
+      .content { grid-template-columns: 1fr; }
+      aside { border-left: 0; border-top: 1px solid var(--line); padding: 2rem 0 0; }
+      .toolbar { justify-content: stretch; }
+      .toolbar .button { flex: 1; }
+    }
+
+    @media print {
+      @page { margin: 13mm; }
+      body { background: #fff; font-size: 10.5pt; }
+      .toolbar, .screen-only { display: none !important; }
+      main { width: 100%; margin: 0; box-shadow: none; border-radius: 0; }
+      header { padding: 0 0 12mm; background: #fff; }
+      h1 { font-size: 31pt; }
+      .content {
+        padding: 8mm 0 0;
+        grid-template-columns: 1.55fr .8fr;
+        gap: 10mm;
+      }
+      aside { padding-left: 8mm; }
+      footer { display: none; }
+      a { color: inherit; text-decoration: none; }
+      section + section { margin-top: 7mm; }
+      .item { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="toolbar screen-only" aria-label="CV actions">
+    <button class="button" type="button" onclick="window.print()">Print / Save PDF</button>
+    <a class="button secondary" href="mailto:sebastianmwoods@gmail.com?subject=Work%20placement%20opportunity">Email me</a>
+  </nav>
+
+  <main>
+    <header>
+      <p class="eyebrow">Year 12 student · Work placement CV</p>
+      <h1>Sebastian Woods</h1>
+      <p class="headline">
+        Reliable and curious Year 12 student looking for a short work placement where I can
+        learn how a professional team works, contribute to useful tasks and build practical
+        experience.
+      </p>
+      <div class="contact" aria-label="Contact details">
+        <span>London, UK</span>
+        <a href="mailto:sebastianmwoods@gmail.com">sebastianmwoods@gmail.com</a>
+        <span> 123456789</span> <! -- phone number -->
+      </div>
+    </header>
+
+    <div class="content">
+      <div>
+        <section>
+          <h2>Profile</h2>
+          <p>
+            I am a motivated sixth-form student with a strong record of meeting deadlines,
+            working well with 
+          </p>
+        </section>
+
+        <section>
+          <h2>Education</h2>
+          <div class="item">
+            <h3>Hampton School</h3>
+            <div class="meta">Year 13 · 2026–2027</div>
+            <p><strong>A levels:</strong> Maths, Further Maths, Chemistry, Physics</p>
+	    <p><strong>Predicted Grades:</strong> A*A*A*A*</p>
+          </div>
+          <div class="item">
+            <h3>GCSEs</h3>
+            <div class="meta">Completed 2025</div>
+            <p>
+              7 grade 9s (incl. Maths, Further Maths), 4 grade 8s (incl. English)
+            </p>
+          </div>
+        </section>
+
+        <section>
+          <h2>Experience & responsibilities</h2>
+          <div class="item">
+            <h3>School project — Team presentation</h3>
+            <div class="meta">Sixth Form · 2026</div>
+            <ul>
+              <li>Worked in a small team to research a topic, divide tasks and deliver on time.</li>
+              <li>Created clear slides and explained findings to classmates and teachers.</li>
+              <li>Responded to feedback and improved the final presentation.</li>
+            </ul>
+          </div>
+          <div class="item">
+            <h3>Volunteering / club / part-time responsibility</h3>
+            <div class="meta">Replace with a real example</div>
+            <ul>
+              <li>Describe what you were responsible for, not just where you were.</li>
+              <li>Use a number where possible, such as people helped, hours volunteered or events supported.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section>
+          <h2>Achievements</h2>
+          <div class="item">
+            <ul>
+              <li>Gold award in both UK Chemistry Olympiad and Cambridge Chemistry challenge </li>
+              <li>Add a second achievement that shows commitment, initiative or improvement.</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+
+      <aside>
+        <section>
+          <h2>Skills</h2>
+          <div class="skills" aria-label="Key skills">
+            <span class="skill">Teamwork</span>
+            <span class="skill">Communication</span>
+            <span class="skill">Organisation</span>
+            <span class="skill">Problem solving</span>
+            <span class="skill">Microsoft 365</span>
+            <span class="skill">Google Workspace</span>
+          </div>
+        </section>
+
+        <section>
+          <h2>Interests</h2>
+          <p>
+            Technology, football, business news and learning practical digital skills.
+            Replace these with specific interests you can comfortably discuss in an interview.
+          </p>
+        </section>
+
+        <section>
+          <h2>Availability</h2>
+          <p>
+            Available for a school-approved Year 12 work placement. Add the exact placement
+            dates here once confirmed.
+          </p>
+        </section>
+
+        <section>
+          <h2>References</h2>
+          <p>Available from school on request.</p>
+        </section>
+
+        <section class="screen-only">
+          <div class="note">
+            <strong>Before publishing:</strong> replace all example text. For a student CV,
+            avoid publishing a home address, date of birth, personal social-media accounts,
+            or other unnecessary sensitive information.
+          </div>
+        </section>
+      </aside>
+    </div>
+
+    <footer>
+      This CV is a static website: no cookies, trackers, databases or paid APIs are required.
+    </footer>
+  </main>
+</body>
+</html>
